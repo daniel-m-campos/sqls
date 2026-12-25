@@ -1,4 +1,4 @@
-FROM golang:1.25.0-alpine3.21 AS build-dev
+FROM golang:1.26.12-alpine3.24 AS build-dev
 WORKDIR /go/src/app
 COPY --link go.mod go.sum ./
 RUN apk --update add --no-cache upx gcc musl-dev || \
