@@ -1,6 +1,6 @@
 module github.com/daniel-m-campos/sqls
 
-go 1.26.0
+go 1.26.12
 
 require (
 	github.com/CodinGame/h2go v0.6.1
